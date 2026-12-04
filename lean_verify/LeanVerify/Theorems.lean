@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms isogen_reentrancy_blocked
+#print axioms isogen_underpaid_rejected
+#print axioms isogen_zero_owner_rejected
+#print axioms isogen_mint_preserves_cap
+#print axioms isogen_mint_conserves_supply_diff
+end LeanVerify
